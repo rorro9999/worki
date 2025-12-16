@@ -1,6 +1,7 @@
 #ifndef WORKI_H
 #define WORKI_H
 
+//👎 struktura rozwiazania, co jak dziala, jest nietrywialna i nie zrozumialem jej z samego headera. po przeczytaniu tam drugiej funkcji w .cpp bylo jasne od razu, ale no.
 struct worek;
 struct przedmiot;
 
